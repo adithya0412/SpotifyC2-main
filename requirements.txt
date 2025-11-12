@@ -1,0 +1,15 @@
+asgiref
+certifi
+chardet
+Django
+django-storages
+djangorestframework
+dropbox
+idna
+ply
+pytz
+requests
+six
+sqlparse
+stone
+urllib3
